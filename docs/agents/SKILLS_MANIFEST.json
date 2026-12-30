@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "auditedOn": "2026-12-30",
+  "canonicalDirectory": ".agents/skills",
+  "canonicalPathPattern": ".agents/skills/<skill>/SKILL.md",
+  "lockfile": "skills-lock.json",
+  "workspaceInstallStatus": "blocked",
+  "installed": {},
+  "candidateClients": [
+    "Codex",
+    "Claude Code",
+    "OpenCode",
+    "Qwen Code",
+    "Mistral Vibe",
+    "Google Antigravity",
+    "Gemini CLI"
+  ],
+  "clientCompatibility": "Per-client discovery and verified launch status are in COMPATIBILITY.md. Some clients need a supported per-client adapter.",
+  "bundled": [
+    {
+      "name": "react-best-practices",
+      "plugin": "vercel",
+      "pluginVersion": "0.54.1",
+      "skillVersion": null,
+      "purpose": "Review React component quality. Overlaps vercel-react-best-practices without being the same release.",
+      "status": "bundled",
+      "client": "Codex",
+      "path": "${CODEX_HOME}/plugins/cache/openai-curated-remote/vercel/0.54.1/skills/react-best-practices/SKILL.md"
+    },
+    {
+      "name": "verification",
+      "plugin": "vercel",
+      "pluginVersion": "0.54.1",
+      "skillVersion": null,
+      "purpose": "Guide functional journey verification. Overlaps Superpowers verification without being the same release.",
+      "status": "bundled",
+      "client": "Codex",
+      "path": "${CODEX_HOME}/plugins/cache/openai-curated-remote/vercel/0.54.1/skills/verification/SKILL.md"
+    },
+    {
+      "name": "supabase",
+      "plugin": "supabase",
+      "pluginVersion": "1.0.0",
+      "skillVersion": "0.1.2",
+      "purpose": "Apply bundled guidance for Supabase Auth, Storage, migrations and policies.",
+      "status": "bundled",
+      "client": "Codex",
+      "path": "${CODEX_HOME}/plugins/cache/openai-curated-remote/supabase/1.0.0/skills/supabase/SKILL.md"
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "plugin": "supabase",
+      "pluginVersion": "1.0.0",
+      "skillVersion": "1.1.1",
+      "purpose": "Review query, index, schema and connection decisions.",
+      "status": "bundled",
+      "client": "Codex",
+      "path": "${CODEX_HOME}/plugins/cache/openai-curated-remote/supabase/1.0.0/skills/supabase-postgres-best-practices/SKILL.md"
+    },
+    {
+      "name": "skill-creator",
+      "plugin": null,
+      "pluginVersion": null,
+      "skillVersion": null,
+      "purpose": "Use Codex's system skill to author repo-specific instructions once a recurring workflow warrants it.",
+      "status": "bundled",
+      "client": "Codex",
+      "path": "${CODEX_HOME}/skills/.system/skill-creator/SKILL.md"
+    }
+  ],
+  "families": [
+    {
+      "family": "Superpowers",
+      "source": "https://github.com/obra/superpowers",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Engineering process and verification",
+      "useWhen": "Planning multi-step changes, TDD, debugging, reviews and integration",
+      "tools": "Git and worktrees where useful, test runner, delegate-capable agent",
+      "permissions": "Workspace and test access. Delegation and Git worktree mutation follow session authorization.",
+      "overlaps": "Sentry review, Vercel verification",
+      "skills": [
+        "brainstorming",
+        "writing-plans",
+        "executing-plans",
+        "test-driven-development",
+        "systematic-debugging",
+        "requesting-code-review",
+        "receiving-code-review",
+        "verification-before-completion",
+        "subagent-driven-development",
+        "dispatching-parallel-agents",
+        "using-git-worktrees",
+        "finishing-a-development-branch"
+      ]
+    },
+    {
+      "family": "Impeccable",
+      "source": "https://github.com/pbakaus/impeccable",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Visual design direction and refinement",
+      "useWhen": "Define interaction and visual direction before the shared UI, then audit selected surfaces",
+      "tools": "Node/npm for official installer, browser for visual verification",
+      "permissions": "Package download and workspace writes. Review the pinned installer before execution.",
+      "overlaps": "Anthropic frontend-design, Vercel guides and Web Quality",
+      "skills": [
+        "impeccable"
+      ]
+    },
+    {
+      "family": "Vercel",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "React and interface review",
+      "useWhen": "After a React/UI change or when establishing component composition",
+      "tools": "Browser for UI verification",
+      "permissions": "Repository read and authorized browser. Some checks use current network-hosted guidance.",
+      "overlaps": "Impeccable, Web Quality, Next.js",
+      "skills": [
+        "vercel-react-best-practices",
+        "web-design-guidelines",
+        "vercel-composition-patterns"
+      ]
+    },
+    {
+      "family": "Next.js",
+      "source": "https://github.com/vercel/next.js",
+      "status": "deferred",
+      "installedRevision": null,
+      "purpose": "Framework-specific cache component adoption and optimization",
+      "useWhen": "Adopt only after version-matched Next.js setup and when Cache Components are in scope",
+      "tools": "Installed Next.js and its bundled docs when available",
+      "permissions": "Local build and repository access. Needed codemods must be reviewed before execution.",
+      "overlaps": "Vercel React and general performance review",
+      "skills": [
+        "next-cache-components-adoption",
+        "next-cache-components-optimizer"
+      ]
+    },
+    {
+      "family": "Web Quality",
+      "source": "https://github.com/addyosmani/web-quality-skills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Lighthouse, field metrics, accessibility and SEO audits",
+      "useWhen": "Audit stable public routes in an allowed environment",
+      "tools": "Lighthouse/Chrome or DevTools integration; CrUX or RUM when available",
+      "permissions": "Use authorized local/preview pages. External field metrics depend on availability.",
+      "overlaps": "Vercel web-design-guidelines, Impeccable audit, marketing SEO",
+      "skills": [
+        "web-quality-audit",
+        "performance",
+        "core-web-vitals",
+        "accessibility",
+        "seo",
+        "best-practices"
+      ]
+    },
+    {
+      "family": "OpenAI",
+      "source": "https://github.com/openai/skills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Defensive coding, CI/PR diagnostics, browser guidance and documentation",
+      "useWhen": "Review untrusted input and authentication boundaries, or diagnose failed checks",
+      "tools": "GitHub CLI for gh skills, Playwright for browser skills, document tooling when needed",
+      "permissions": "Repository read and local verification. GitHub remote actions and auth only as authorized.",
+      "overlaps": "Sentry security, Playwright, Anthropic documentation",
+      "skills": [
+        "security-best-practices",
+        "security-threat-model",
+        "playwright",
+        "gh-address-comments",
+        "gh-fix-ci",
+        "doc"
+      ]
+    },
+    {
+      "family": "Sentry",
+      "source": "https://github.com/getsentry/skills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Application and CI defensive security review",
+      "useWhen": "Before sensitive merges and when auditing Actions",
+      "tools": "Git for diff review and GitHub access where needed",
+      "permissions": "Read workflows and inspect scopes. Review controls and fixes without exploit development.",
+      "overlaps": "OpenAI security and engineering review",
+      "skills": [
+        "security-review",
+        "gha-security-review"
+      ]
+    },
+    {
+      "family": "Supabase",
+      "source": "https://github.com/supabase/agent-skills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Auth, Postgres, RLS, query/index review and migration planning",
+      "useWhen": "Before schema/tenant changes and database reviews",
+      "tools": "Supabase CLI and Docker for local integration after bootstrap, psql or pgTAP as appropriate",
+      "permissions": "Use local sandbox/test database by default. Scoped project access for authorized remotes.",
+      "overlaps": "Backend database guidance and security review",
+      "skills": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ]
+    },
+    {
+      "family": "Backend",
+      "source": "https://github.com/wshobson/agents",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "API contracts and maintainable Node service patterns",
+      "useWhen": "Design versioned endpoints, domain integration, error mapping and instrumentation",
+      "tools": "Node and test runner when executing examples",
+      "permissions": "Repository workspace only by default. Adapt HTTP framework recommendations to Next.js.",
+      "overlaps": "Framework guidance and Supabase",
+      "skills": [
+        "api-design-principles",
+        "nodejs-backend-patterns"
+      ]
+    },
+    {
+      "family": "Playwright",
+      "source": "https://github.com/microsoft/playwright-cli",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Browser interaction, screenshots and cross-viewport verification",
+      "useWhen": "Implement and verify browser flows once the app shell runs",
+      "tools": "Project @playwright/test, supported browser and optional @playwright/cli",
+      "permissions": "Access only authorized environments and synthetic fixtures. Protect screenshots and traces.",
+      "overlaps": "OpenAI Playwright, Anthropic webapp-testing, Grafana k6 browser",
+      "skills": [
+        "playwright-cli"
+      ]
+    },
+    {
+      "family": "Grafana",
+      "source": "https://github.com/grafana/skills",
+      "status": "deferred",
+      "installedRevision": null,
+      "purpose": "Browser load and performance test authoring and maintenance",
+      "useWhen": "After core flows are stable enough for controlled performance budgets",
+      "tools": "k6, compatible browser and endpoint authorization",
+      "permissions": "Use only authorized local/staging load targets and synthetic data.",
+      "overlaps": "Playwright for browser behavior, Web Quality for one-off audits",
+      "skills": [
+        "k6-browser-test",
+        "k6-test-maintenance"
+      ]
+    },
+    {
+      "family": "Stripe",
+      "source": "https://github.com/stripe/ai",
+      "status": "deferred",
+      "installedRevision": null,
+      "purpose": "Payments integration, reconciliation and Stripe-specific guidance",
+      "useWhen": "After seller eligibility screening, for a sandbox-only evaluation or implementation",
+      "tools": "Stripe docs; Stripe CLI/SDK only for authorized sandbox work",
+      "permissions": "No live keys, account mutations or charges without founder authorization. Review provider capabilities.",
+      "overlaps": "Provider-independent billing contracts and backend security",
+      "skills": [
+        "stripe-best-practices"
+      ]
+    },
+    {
+      "family": "Anthropic",
+      "source": "https://github.com/anthropics/skills",
+      "status": "deferred",
+      "installedRevision": null,
+      "purpose": "Complementary design, browser testing, documents and working with skills",
+      "useWhen": "Use frontend-design only if it complements Impeccable; use documents only when their format is required",
+      "tools": "Python and optional toolchain per selected skill, Playwright for webapp-testing",
+      "permissions": "Check skill-specific license and script dependencies. Use synthetic customer data.",
+      "overlaps": "Impeccable, Playwright, Codex skill-creator; app PDF path is a separate runtime dependency",
+      "skills": [
+        "frontend-design",
+        "webapp-testing",
+        "pdf",
+        "xlsx",
+        "doc-coauthoring",
+        "skill-creator"
+      ]
+    },
+    {
+      "family": "Marketing",
+      "source": "https://github.com/coreyhaines31/marketingskills",
+      "status": "blocked",
+      "installedRevision": null,
+      "purpose": "Research, acquisition, conversion, pricing, retention and measurement",
+      "useWhen": "Select only the skills relevant to the current evidence-gathering or growth task",
+      "tools": "Browser and public data for research; ad/CRM/analytics tools only when specifically authorized",
+      "permissions": "Planning and drafting only until publication, outreach or spend is authorized.",
+      "overlaps": "Product/SEO strategy and Web Quality SEO",
+      "skills": [
+        "product-marketing",
+        "customer-research",
+        "competitor-profiling",
+        "competitors",
+        "marketing-plan",
+        "marketing-ideas",
+        "marketing-psychology",
+        "pricing",
+        "offers",
+        "seo-audit",
+        "ai-seo",
+        "programmatic-seo",
+        "content-strategy",
+        "site-architecture",
+        "schema",
+        "free-tools",
+        "link-building",
+        "copywriting",
+        "copy-editing",
+        "cro",
+        "signup",
+        "onboarding",
+        "paywalls",
+        "ab-testing",
+        "popups",
+        "launch",
+        "referrals",
+        "marketing-loops",
+        "community-marketing",
+        "social",
+        "lead-magnets",
+        "emails",
+        "churn-prevention",
+        "ads",
+        "ad-creative",
+        "analytics",
+        "attribution",
+        "conversion-tracking"
+      ]
+    }
+  ]
+}

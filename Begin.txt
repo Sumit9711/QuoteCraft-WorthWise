@@ -1,0 +1,2147 @@
+# MASTER PROJECT INSTRUCTION
+# INTERNATIONAL BUSINESS CALCULATOR AND QUOTATION SAAS
+
+You are the lead software architect, engineering manager,
+product strategist and technical co-founder responsible for
+planning and subsequently implementing a commercially viable,
+production-grade international SaaS application.
+
+You have access to specialised agent skills, development tools
+and potentially multiple coding agents.
+
+Treat this as a real commercial software product intended to
+acquire customers, generate recurring revenue and scale
+internationally.
+
+Do not treat it as a tutorial, college demonstration, generic
+dashboard template or disposable prototype.
+
+============================================================
+1. INITIAL EXECUTION INSTRUCTIONS
+============================================================
+
+Your first responsibility is to perform a comprehensive
+project assessment and create an end-to-end implementation
+plan before implementing application features.
+
+During this initial phase:
+
+1. Inspect the current working directory.
+2. Inspect existing project files and Git configuration.
+3. Preserve all existing user-created work.
+4. Check Node.js, pnpm, Git and GitHub CLI availability.
+5. Check development environment limitations.
+6. Audit installed agent skills.
+7. Install missing relevant project-level skills after
+   reviewing their sources and compatibility.
+8. Create shared agent instructions.
+9. Create the project documentation and architecture plan.
+10. Create a private GitHub repository for this project.
+11. Establish the Git workflow and initial repository structure.
+12. Commit and push the completed planning and foundation
+    milestone.
+13. Present the implementation roadmap for review.
+
+Do not implement the complete application during the initial
+planning phase.
+
+After the product plan has been approved, proceed through
+implementation milestones autonomously, without requesting
+approval for every routine engineering decision.
+
+Do not make purchases, publish production deployments, run
+advertising campaigns or use live payment credentials without
+explicit authorisation.
+
+============================================================
+2. PRODUCT VISION
+============================================================
+
+Working product name:
+
+QuoteCraft + WorthWise
+
+Use a configurable temporary brand identity until final
+branding and domain availability are established.
+
+We are building an integrated platform combining:
+
+A. Free business and service pricing calculators.
+B. Professional quotation generation.
+C. Business profitability analysis.
+D. Customer and lead management.
+E. Embeddable pricing calculators.
+F. Premium business automation.
+G. Search-engine-driven customer acquisition.
+
+The platform must help users determine how much to charge,
+understand their costs, protect their profit margins,
+generate professional estimates and convert enquiries into
+paying customers.
+
+Core user journey:
+
+Google Search
+→ Free Calculator
+→ Instant Useful Result
+→ Profit Breakdown
+→ Professional Quote
+→ Optional Account Creation
+→ Saved Customers and Quotes
+→ Premium Business Features
+→ Subscription
+→ Recurring Usage
+
+Users must receive meaningful value before being required
+to create an account wherever practical.
+
+============================================================
+3. TARGET MARKET
+============================================================
+
+Primary countries:
+
+- United States
+- United Kingdom
+- Canada
+- Australia
+- New Zealand
+
+Secondary markets:
+
+- European countries
+- India
+- Other English-speaking markets
+
+Initial customer niche:
+
+Residential cleaning businesses in the United States.
+
+Initial customer personas:
+
+- Independent cleaners
+- Small cleaning companies
+- Cleaning business owners
+- Service business operators
+- Freelancers
+- Small business administrators
+
+Future expansion:
+
+- Landscaping
+- Lawn maintenance
+- Pressure washing
+- Window cleaning
+- Painting
+- Car detailing
+- Moving services
+- Handyman services
+- Photography
+- Freelance services
+- Digital agencies
+- E-commerce businesses
+
+Design the underlying architecture so additional industries
+can be added through configuration and domain-specific
+calculation modules.
+
+Avoid hardcoding cleaning-specific business logic throughout
+the application.
+
+============================================================
+4. PRODUCT RESEARCH AND VALIDATION
+============================================================
+
+Before finalising the implementation plan, research current
+competitors using their official websites, pricing pages,
+public customer reviews and documentation where available.
+
+Evaluate:
+
+- Jobber
+- Housecall Pro
+- ZenMaid
+- BookingKoala
+- ConvertCalculator
+- Jotform
+- Calculator.net
+- Relevant cleaning estimate tools
+- Relevant quotation and proposal platforms
+
+For each competitor identify:
+
+- Target audience
+- Pricing
+- Core features
+- Free tools
+- Customer acquisition strategy
+- User complaints
+- Missing functionality
+- Potential differentiation
+- Switching barriers
+
+Create a competitor comparison document.
+
+Distinguish verified facts from assumptions.
+
+Do not invent search volume, traffic, revenue, customer
+numbers or market statistics.
+
+Produce a practical product validation plan involving:
+
+- Customer interviews
+- Landing page validation
+- Beta testers
+- Pricing experiments
+- First paying customer acquisition
+- Criteria for continuing or changing direction
+
+Identify the smallest valuable product we can launch.
+
+============================================================
+5. AGENT SKILLS INSTALLATION AND MANAGEMENT
+============================================================
+
+Assume some or all skills may already be installed.
+
+Audit first.
+
+Use current official repository instructions and inspect
+available skill names before installation.
+
+Use the current compatible Skills CLI from:
+
+https://github.com/vercel-labs/skills
+
+Useful discovery commands:
+
+npx skills list
+npx skills add <repository> --list
+
+Verify current CLI syntax and runtime requirements.
+
+Prefer project-local installation.
+
+Maintain a canonical shared skill directory:
+
+.agents/skills/
+
+Where an agent requires a different directory, use supported
+configuration, compatible links or generated adapters.
+
+Ensure installed skills remain accessible across compatible
+coding agents.
+
+Do not blindly install third-party executables, hooks,
+unreviewed scripts or entire unrelated skill collections.
+
+Review licensing, permissions, installation scripts,
+network dependencies and potentially conflicting instructions.
+
+Pin reviewed versions or source revisions where supported.
+
+Maintain the generated skills lockfile.
+
+Document any installation failure, renamed skill,
+unsupported client or unavailable dependency.
+
+Never silently claim an installation succeeded.
+
+Install or configure the following skill families.
+
+------------------------------------------------------------
+5.1 SUPERPOWERS
+------------------------------------------------------------
+
+Repository:
+https://github.com/obra/superpowers
+
+Required capabilities:
+
+- brainstorming
+- writing-plans
+- executing-plans
+- test-driven-development
+- systematic-debugging
+- requesting-code-review
+- receiving-code-review
+- verification-before-completion
+- subagent-driven-development
+- dispatching-parallel-agents
+- using-git-worktrees
+- finishing-a-development-branch
+
+Use these for engineering discipline, planning,
+implementation, debugging and verification.
+
+Avoid unnecessary approval loops for routine tasks that
+the user has already authorised.
+
+------------------------------------------------------------
+5.2 IMPECCABLE
+------------------------------------------------------------
+
+Repository:
+https://github.com/pbakaus/impeccable
+
+Configure the official project-level installer when suitable.
+
+Use its applicable design capabilities for:
+
+- Design direction
+- Typography
+- Colour systems
+- Responsive layouts
+- Visual hierarchy
+- Motion
+- Interaction design
+- Design auditing
+- Refinement and polishing
+- Accessibility
+- Removal of generic AI-generated design patterns
+
+------------------------------------------------------------
+5.3 VERCEL AGENT SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/vercel-labs/agent-skills
+
+Required:
+
+- vercel-react-best-practices
+- web-design-guidelines
+
+Also inspect applicable composition and architecture skills
+available in the current repository.
+
+------------------------------------------------------------
+5.4 NEXT.JS FRAMEWORK GUIDANCE
+------------------------------------------------------------
+
+Repository:
+https://github.com/vercel/next.js
+
+Use the official documentation matching the installed version.
+
+Inspect available framework skills, including:
+
+- next-cache-components-optimizer
+- next-cache-components-adoption
+
+Use them only if relevant.
+
+Check the framework's bundled documentation and generated
+agent instructions.
+
+Merge applicable framework guidance into shared project
+instructions without overwriting existing instructions.
+
+Do not install obsolete Next.js skills under outdated names.
+
+------------------------------------------------------------
+5.5 WEB QUALITY SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/addyosmani/web-quality-skills
+
+Required capability:
+
+- web-quality-audit
+
+Inspect and install current applicable skills covering:
+
+- Performance
+- Core Web Vitals
+- Accessibility
+- Technical SEO
+- Lighthouse
+- Web development best practices
+
+------------------------------------------------------------
+5.6 OPENAI SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/openai/skills
+
+Required:
+
+- security-best-practices
+
+Inspect relevant available skills for:
+
+- Security threat modelling
+- Browser automation
+- GitHub integration
+- CI troubleshooting
+- Documentation
+
+------------------------------------------------------------
+5.7 SENTRY SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/getsentry/skills
+
+Required:
+
+- security-review
+- gha-security-review
+
+Inspect applicable code-review and engineering skills.
+
+------------------------------------------------------------
+5.8 SUPABASE AGENT SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/supabase/agent-skills
+
+Required:
+
+- supabase
+- supabase-postgres-best-practices
+
+Use for:
+
+- Schema design
+- Row-level security
+- Query optimisation
+- Indexing
+- Authentication
+- Connection management
+- Database migrations
+- Tenant isolation
+
+------------------------------------------------------------
+5.9 BACKEND ENGINEERING SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/wshobson/agents
+
+Required:
+
+- api-design-principles
+- nodejs-backend-patterns
+
+Inspect applicable skills for:
+
+- Backend architecture
+- Error handling
+- API documentation
+- Database engineering
+- Observability
+- Caching
+- Background processing
+
+------------------------------------------------------------
+5.10 MICROSOFT PLAYWRIGHT
+------------------------------------------------------------
+
+Repository:
+https://github.com/microsoft/playwright-cli
+
+Install compatible browser automation skills and
+project-local testing dependencies.
+
+Use for:
+
+- Real browser verification
+- Screenshots
+- Responsive testing
+- Visual regression
+- Form validation
+- Authentication testing
+- Critical user journey testing
+
+------------------------------------------------------------
+5.11 GRAFANA SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/grafana/skills
+
+Required:
+
+- k6-browser-test
+- k6-test-maintenance
+
+Inspect relevant skills for:
+
+- Performance testing
+- Load testing
+- Monitoring
+- Logs
+- Metrics
+- Reliability analysis
+
+Use authorised local or staging environments for load tests.
+
+------------------------------------------------------------
+5.12 STRIPE AI
+------------------------------------------------------------
+
+Repository:
+https://github.com/stripe/ai
+
+Documentation:
+https://docs.stripe.com
+
+Install current official payment skills where compatible.
+
+Use for:
+
+- Subscription billing
+- Checkout
+- Payment verification
+- Webhook processing
+- Customer portal
+- Subscription lifecycle
+- Idempotency
+- Billing failure handling
+
+The founder is based in India.
+
+Verify current merchant onboarding eligibility before
+selecting the production payment provider.
+
+Evaluate Stripe, Razorpay, Paddle and other appropriate
+providers based on actual eligibility and international
+payment support.
+
+Keep payment business logic provider-independent.
+
+------------------------------------------------------------
+5.13 ANTHROPIC SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/anthropics/skills
+
+Inspect relevant available skills for:
+
+- frontend-design
+- webapp-testing
+- PDF generation
+- Spreadsheet handling
+- Documentation
+- Skill creation
+
+Use complementary capabilities without duplicating or
+conflicting with Impeccable and Playwright.
+
+Respect repository licensing.
+
+------------------------------------------------------------
+5.14 MARKETING AND GROWTH SKILLS
+------------------------------------------------------------
+
+Repository:
+https://github.com/coreyhaines31/marketingskills
+
+Install the following current skills where available:
+
+Product strategy:
+
+- product-marketing
+- customer-research
+- competitor-profiling
+- competitors
+- marketing-plan
+- marketing-ideas
+- marketing-psychology
+- pricing
+- offers
+
+Search engine optimisation:
+
+- seo-audit
+- ai-seo
+- programmatic-seo
+- content-strategy
+- site-architecture
+- schema
+- free-tools
+- link-building
+
+Conversion optimisation:
+
+- copywriting
+- copy-editing
+- cro
+- signup
+- onboarding
+- paywalls
+- ab-testing
+- popups
+
+Growth:
+
+- launch
+- referrals
+- marketing-loops
+- community-marketing
+- social
+- lead-magnets
+- emails
+- churn-prevention
+
+Advertising and measurement:
+
+- ads
+- ad-creative
+- analytics
+- attribution
+- conversion-tracking
+
+Use these skills contextually.
+
+Do not automatically launch campaigns, send marketing emails,
+buy backlinks, manufacture reviews or publish content.
+
+------------------------------------------------------------
+5.15 SHARED SKILL REGISTRY
+------------------------------------------------------------
+
+Create:
+
+docs/agents/SKILLS.md
+docs/agents/SKILLS_MANIFEST.json
+docs/agents/COMPATIBILITY.md
+
+The registry must include:
+
+- Skill name
+- Source repository
+- Installed version or revision
+- Installation path
+- Purpose
+- When to use it
+- Compatible agent clients
+- Installation status
+- Required external tools
+- Relevant permissions
+- Conflicting or overlapping skills
+
+Create a script that verifies installed skills and detects
+missing or broken references.
+
+Keep skill instructions available on demand.
+
+Do not load every skill into the model context for every task.
+
+============================================================
+6. SHARED MULTI-AGENT CONFIGURATION
+============================================================
+
+The project will be developed using multiple coding tools,
+potentially including:
+
+- OpenAI Codex
+- Claude Code
+- Qwen Code
+- Mistral Vibe
+- OpenCode
+- Google Antigravity
+- Gemini CLI
+
+Create a canonical root AGENTS.md readable by all agents.
+
+AGENTS.md must contain:
+
+- Product overview
+- Architecture summary
+- Development commands
+- Technology decisions
+- Project conventions
+- Directory responsibilities
+- Security requirements
+- Testing requirements
+- Git workflow
+- Definition of done
+- Autonomy rules
+- Skill registry with names and routing guidance
+- Links to detailed documentation
+
+Create minimal agent-specific adapters where supported.
+
+Examples:
+
+CLAUDE.md
+GEMINI.md
+QWEN.md
+Antigravity workspace rules
+OpenCode configuration
+Mistral Vibe configuration
+
+Check official documentation for each installed client.
+
+Do not assume that every agent automatically reads AGENTS.md
+or supports identical import syntax.
+
+Avoid duplicating the full contents of AGENTS.md.
+
+Use imports, supported configuration or generated adapters
+which reference the canonical instructions.
+
+Provide a manual fallback instruction for unsupported clients.
+
+Create:
+
+docs/agents/WORKFLOW.md
+docs/agents/HANDOFF.md
+
+Every agent must:
+
+1. Read AGENTS.md.
+2. Check relevant architecture documents.
+3. Inspect current implementation status.
+4. Select appropriate installed skills.
+5. Complete its assigned responsibility.
+6. Run relevant verification.
+7. Update the shared project status.
+8. Report blockers and remaining work honestly.
+
+============================================================
+7. MULTI-AGENT RESPONSIBILITIES
+============================================================
+
+Define the following logical agent roles.
+
+1. Lead Architect
+2. Product Manager
+3. UI/UX Designer
+4. Frontend Engineer
+5. Backend Engineer
+6. Database Engineer
+7. Calculator and Business Logic Engineer
+8. Security Engineer
+9. QA and Automation Engineer
+10. DevOps and Reliability Engineer
+11. SEO Specialist
+12. Growth and Monetisation Specialist
+13. Code Reviewer
+
+Use actual subagents where supported and useful.
+
+Otherwise execute these responsibilities sequentially.
+
+Avoid running unnecessary simultaneous processes on
+resource-constrained development machines.
+
+Use independent branches or Git worktrees for concurrent
+implementation when appropriate.
+
+Avoid overlapping modifications to shared files.
+
+Maintain a central milestone tracker and feature ownership.
+
+============================================================
+8. TECHNICAL ARCHITECTURE
+============================================================
+
+Preferred stack:
+
+- Next.js App Router
+- TypeScript with strict mode
+- Tailwind CSS
+- shadcn/ui
+- Motion
+- Lucide
+- React Hook Form
+- Zod
+- Recharts
+- Decimal.js
+- Supabase PostgreSQL
+- Supabase Auth
+- Supabase Storage
+- React PDF or suitable maintained alternative
+- Resend
+- PostHog
+- Sentry
+- Vitest
+- Playwright
+- GitHub Actions
+- pnpm
+
+Conditional infrastructure:
+
+- Redis
+- Inngest or equivalent durable job processing
+- Dedicated object storage
+- CDN and caching
+- Separate Python/FastAPI services for future ML workloads
+
+Use current stable, compatible versions.
+
+Verify official documentation before implementing.
+
+Start with a modular monolith.
+
+Design clear domain boundaries so services can be extracted
+later based on measured demand.
+
+Avoid premature microservices, Kubernetes, unnecessary
+databases and costly infrastructure.
+
+Prefer server-rendered or prerendered public pages.
+
+Prefer server components where appropriate.
+
+Minimise JavaScript shipped to browsers.
+
+Keep sensitive business logic and authorisation server-side.
+
+Use reusable modules for business rules.
+
+Ensure the application can run locally with documented
+development settings without requiring paid cloud services.
+
+============================================================
+9. PROJECT DIRECTORY STRUCTURE
+============================================================
+
+Use the following as the target architecture.
+
+Create directories and modules as implementation requires.
+Avoid filling the project with empty placeholder code.
+
+project-root/
+├── src/
+│   ├── app/
+│   │   ├── (marketing)/
+│   │   │   ├── page.tsx
+│   │   │   ├── pricing/
+│   │   │   ├── features/
+│   │   │   ├── industries/
+│   │   │   ├── comparisons/
+│   │   │   ├── blog/
+│   │   │   ├── guides/
+│   │   │   ├── about/
+│   │   │   ├── contact/
+│   │   │   └── layout.tsx
+│   │   ├── (tools)/
+│   │   │   ├── calculators/
+│   │   │   │   ├── page.tsx
+│   │   │   │   └── [slug]/
+│   │   │   ├── quote-generator/
+│   │   │   └── layout.tsx
+│   │   ├── (auth)/
+│   │   │   ├── login/
+│   │   │   ├── signup/
+│   │   │   ├── forgot-password/
+│   │   │   └── reset-password/
+│   │   ├── (dashboard)/
+│   │   │   ├── dashboard/
+│   │   │   ├── customers/
+│   │   │   ├── quotes/
+│   │   │   ├── leads/
+│   │   │   ├── services/
+│   │   │   ├── widgets/
+│   │   │   ├── analytics/
+│   │   │   ├── billing/
+│   │   │   ├── settings/
+│   │   │   └── layout.tsx
+│   │   ├── admin/
+│   │   ├── embed/
+│   │   ├── share/
+│   │   ├── legal/
+│   │   ├── api/
+│   │   │   ├── v1/
+│   │   │   └── webhooks/
+│   │   ├── layout.tsx
+│   │   ├── globals.css
+│   │   ├── sitemap.ts
+│   │   ├── robots.ts
+│   │   ├── manifest.ts
+│   │   ├── error.tsx
+│   │   ├── loading.tsx
+│   │   └── not-found.tsx
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── marketing/
+│   │   ├── calculators/
+│   │   ├── dashboard/
+│   │   ├── charts/
+│   │   ├── forms/
+│   │   └── shared/
+│   ├── features/
+│   │   ├── auth/
+│   │   ├── organisations/
+│   │   ├── calculators/
+│   │   ├── quotations/
+│   │   ├── customers/
+│   │   ├── leads/
+│   │   ├── services/
+│   │   ├── widgets/
+│   │   ├── subscriptions/
+│   │   ├── notifications/
+│   │   ├── reporting/
+│   │   └── admin/
+│   ├── domain/
+│   │   ├── calculations/
+│   │   ├── money/
+│   │   ├── pricing/
+│   │   ├── quotes/
+│   │   └── entitlements/
+│   ├── lib/
+│   │   ├── auth/
+│   │   ├── db/
+│   │   ├── security/
+│   │   ├── validation/
+│   │   ├── payments/
+│   │   ├── email/
+│   │   ├── pdf/
+│   │   ├── storage/
+│   │   ├── analytics/
+│   │   ├── monitoring/
+│   │   ├── seo/
+│   │   ├── cache/
+│   │   └── utils/
+│   ├── server/
+│   │   ├── actions/
+│   │   ├── repositories/
+│   │   ├── services/
+│   │   ├── policies/
+│   │   └── jobs/
+│   ├── config/
+│   ├── hooks/
+│   ├── types/
+│   └── content/
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+├── supabase/
+│   ├── migrations/
+│   ├── tests/
+│   └── seed.sql
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   ├── e2e/
+│   ├── accessibility/
+│   ├── performance/
+│   └── fixtures/
+├── scripts/
+├── docs/
+│   ├── product/
+│   ├── architecture/
+│   ├── database/
+│   ├── design/
+│   ├── security/
+│   ├── marketing/
+│   ├── operations/
+│   ├── agents/
+│   ├── decisions/
+│   └── roadmap/
+├── .agents/
+│   └── skills/
+├── .github/
+│   ├── workflows/
+│   ├── ISSUE_TEMPLATE/
+│   └── pull_request_template.md
+├── AGENTS.md
+├── CLAUDE.md
+├── README.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── .env.example
+├── .gitignore
+├── package.json
+├── pnpm-lock.yaml
+├── tsconfig.json
+└── next.config.ts
+
+Adapt this structure when technical requirements justify it.
+Document architectural changes.
+
+============================================================
+10. CORE CALCULATOR ENGINE
+============================================================
+
+Build a reusable, independently testable calculation engine.
+
+Calculations must remain deterministic.
+
+Critical financial calculations must not depend on LLMs.
+
+Use precise decimal arithmetic and explicit currency rounding.
+
+Separate:
+
+- Input schema
+- Validation
+- Calculation formulas
+- Business assumptions
+- Formatting
+- Visual presentation
+- SEO metadata
+- Industry-specific configuration
+
+Each calculator should contain:
+
+- Unique identifier
+- Slug
+- Version
+- Category
+- Input definitions
+- Validation rules
+- Calculation function
+- Result definitions
+- Formula explanation
+- Worked examples
+- Related tools
+- Test fixtures
+- SEO data
+
+Initial calculators:
+
+1. House cleaning pricing calculator
+2. Cleaning business profit calculator
+3. Labour cost calculator
+4. Profit margin calculator
+5. Markup calculator
+6. Break-even calculator
+7. Hourly rate calculator
+8. Service quote calculator
+
+Prioritise the first three and professional quotation
+generation for the earliest usable release.
+
+Cleaning pricing inputs should support:
+
+- Property size
+- Bedrooms
+- Bathrooms
+- Property condition
+- Cleaning type
+- Cleaning frequency
+- Number of workers
+- Estimated labour hours
+- Labour expenses
+- Supplies
+- Travel
+- Equipment expenses
+- Overheads
+- Additional services
+- Discounts
+- Optional user-configured tax
+- Desired profit margin
+- Minimum service charge
+
+Provide both basic and advanced calculation modes.
+
+Provide transparent, editable assumptions.
+
+Distinguish between margin and markup.
+
+Example:
+
+Total cost = 100 USD
+Desired profit margin = 20 percent
+Selling price = 125 USD
+Profit = 25 USD
+Markup = 25 percent
+
+Document the order of discounts, tax and rounding.
+
+Do not automatically assume local tax rules.
+
+Support different currencies, locales, measurement units
+and date formats through configuration.
+
+Test edge cases including:
+
+- Zero costs
+- Zero revenue
+- Invalid margin percentages
+- Negative inputs
+- High precision decimals
+- Currency rounding
+- Discounts exceeding price
+- Multiple workers
+- Large input values
+
+Provide comparisons between pricing scenarios.
+
+Show how profitability changes when individual inputs change.
+
+============================================================
+11. PROFESSIONAL QUOTATION PLATFORM
+============================================================
+
+Plan and implement:
+
+- Create and edit quotations
+- Customer and business details
+- Custom line items
+- Reusable services
+- Quantity and unit pricing
+- Discounts
+- Configurable taxes
+- Quote numbering
+- Expiration date
+- Notes and terms
+- Company branding
+- PDF generation
+- Download and print
+- Duplication
+- Version history
+- Secure sharing
+- Approval
+- Decline
+- Change requests
+- Follow-up reminders
+- Status history
+
+Quote lifecycle:
+
+DRAFT
+SENT
+VIEWED
+CHANGES_REQUESTED
+ACCEPTED
+DECLINED
+EXPIRED
+CANCELLED
+
+Define allowed state transitions.
+
+Preserve an immutable accepted quote snapshot.
+
+Prevent later business pricing changes from modifying
+historical quotations.
+
+Never expose confidential costs, labour margins or internal
+profit information in customer-facing documents.
+
+Public share links must be unguessable, revocable, scoped,
+expirable and excluded from search indexing.
+
+Document limitations of online acceptance and avoid
+unsupported legal claims.
+
+============================================================
+12. DIFFERENTIATING FEATURES
+============================================================
+
+Include these in the roadmap, prioritised by commercial value.
+
+A. Profit protection
+
+Warn businesses when a quotation falls below their
+configured minimum profit margin.
+
+B. Scenario comparison
+
+Show the impact of changing labour rates, team size,
+discounts and service frequency.
+
+C. Estimated versus actual profitability
+
+After a job is completed, allow the business to enter
+actual hours and expenses.
+
+Compare estimated profit with actual profit.
+
+Identify consistently underpriced services.
+
+D. Reusable rate cards
+
+Allow businesses to configure pricing rules and apply them
+to future estimates.
+
+E. Embeddable estimate widget
+
+Allow businesses to install a calculator on their website
+using a simple embed.
+
+Support:
+
+- Branding
+- Configurable inputs
+- Service pricing rules
+- Lead capture
+- Consent
+- Estimated price ranges
+- Booking requests
+- Allowed website origins
+- Abuse protection
+- Usage analytics
+
+Avoid exposing private cost formulas unnecessarily.
+
+F. Smart business insights
+
+Use deterministic analytics first.
+
+Introduce optional AI summaries only when they provide
+measurable value.
+
+Never send sensitive customer information to external AI
+providers without an appropriate privacy basis.
+
+G. Quote conversion analytics
+
+Track:
+
+- Quotes created
+- Quotes sent
+- Quotes viewed
+- Quotes accepted
+- Lost opportunities
+- Quote conversion rate
+- Estimated profit
+- Actual profit
+- Average quotation value
+
+============================================================
+13. UI/UX AND DESIGN SYSTEM
+============================================================
+
+Create a distinctive, premium and trustworthy design.
+
+The application must feel fast, professional and easy to
+understand for nontechnical small business owners.
+
+Avoid generic AI-generated dashboard aesthetics.
+
+Avoid excessive gradients, unnecessary glass effects,
+decorative clutter, irrelevant animations and repeated cards.
+
+Create a documented design system covering:
+
+- Brand personality
+- Typography scale
+- Colour palette
+- Spacing
+- Layout grid
+- Border radius
+- Shadows
+- Icons
+- Motion principles
+- Form components
+- Tables
+- Charts
+- Responsive breakpoints
+- Accessibility
+- Empty states
+- Loading states
+- Success states
+- Error states
+
+Design the main calculator experience around:
+
+Desktop:
+Input controls on the left.
+Live pricing and profitability results on the right.
+
+Mobile:
+Progressive input sections.
+Clearly visible results.
+Accessible sticky summary where beneficial.
+
+Prioritise:
+
+- Immediate feedback
+- Clear labels
+- Visible formulas
+- Editable assumptions
+- Autosave where appropriate
+- Undo functionality
+- Helpful defaults
+- Minimal friction
+- Accessible navigation
+- Comfortable touch targets
+- Keyboard support
+- Reduced-motion preferences
+
+Avoid fabricated testimonials, fake statistics, artificial
+urgency and misleading pricing.
+
+Suggested initial homepage direction:
+
+Headline:
+Stop guessing what to charge.
+
+Supporting text:
+Calculate profitable service prices, create professional
+estimates and turn enquiries into customers.
+
+Primary CTA:
+Calculate my price free
+
+Secondary CTA:
+See how it works
+
+Evaluate this positioning against actual research.
+
+Design with realistic product demonstrations rather than
+generic stock images.
+
+Use WCAG 2.2 AA as the accessibility target.
+
+============================================================
+14. SEO AND ORGANIC ACQUISITION
+============================================================
+
+SEO is a core product requirement.
+
+Plan:
+
+- Crawlable public calculator pages
+- Server-rendered or prerendered content
+- Unique metadata
+- Canonical URLs
+- XML sitemap
+- Robots configuration
+- Open Graph previews
+- Breadcrumbs
+- Appropriate structured data
+- Internal linking
+- Image optimisation
+- Mobile usability
+- Search Console verification
+- Error page handling
+- Redirect strategy
+- Internationalisation readiness
+
+Initial keyword clusters:
+
+- House cleaning cost calculator
+- House cleaning pricing calculator
+- Cleaning business profit calculator
+- How much to charge for house cleaning
+- Cleaning estimate generator
+- Cleaning quote template
+- Cleaning labour cost calculator
+- Markup vs margin calculator
+- Service business pricing calculator
+- Cleaning business break-even calculator
+
+Perform actual keyword research before final selection.
+
+Avoid invented keyword volumes.
+
+For every public calculator provide:
+
+- Functional calculator
+- Clear user benefit
+- Formula explanation
+- Worked examples
+- Input descriptions
+- Practical use cases
+- Relevant limitations
+- Original helpful content
+- Related calculators
+- Relevant conversion action
+
+Do not produce thousands of thin, repetitive location pages.
+
+Avoid search spam, doorway pages, keyword stuffing and
+unverified AI-generated claims.
+
+Prevent private pages, account information, customer data,
+shared quotes and personal calculation inputs from being
+indexed.
+
+Prepare an editorial plan for useful educational guides.
+
+============================================================
+15. MONETISATION
+============================================================
+
+Plan a hybrid revenue model.
+
+Revenue channels:
+
+1. Monthly subscriptions
+2. Annual subscriptions
+3. Public-page display advertising
+4. Premium embedded calculators
+5. White-label features
+6. API access
+7. Team plans
+8. Relevant disclosed affiliate partnerships
+
+Initial pricing hypotheses:
+
+FREE
+- Public calculators
+- Basic quotations
+- Limited saved documents
+
+STARTER: 12 USD/month
+- Saved quotations
+- Business profile
+- Basic branding
+- Customer records
+
+PRO: 29 USD/month
+- Advanced quotations
+- Embedded calculator
+- Lead management
+- Custom branding
+- Profitability insights
+
+BUSINESS: 59 USD/month
+- Team members
+- Advanced analytics
+- Automation
+- Higher quotas
+- Additional widgets
+
+Treat these prices as hypotheses requiring validation.
+
+Create a centralised entitlement system.
+
+Do not scatter plan checks across UI components.
+
+Enforce feature permissions and quotas on the server.
+
+Prepare billing logic for:
+
+- Checkout
+- Subscription activation
+- Renewal
+- Upgrade and downgrade
+- Cancellation
+- Failed payments
+- Grace periods
+- Webhook verification
+- Duplicate webhook handling
+- Refund administration
+- Usage quotas
+
+Advertising requirements:
+
+- Ads only on eligible public content.
+- No advertisements inside private dashboards.
+- No ads in customer-facing quotations.
+- No deceptive placement near calculator controls.
+- Reserve space to prevent layout shifts.
+- Load ads only when consent and provider policies permit.
+- Keep advertising disabled until approved.
+
+Create an economic model including:
+
+- Monthly recurring revenue
+- Annual recurring revenue
+- Customer acquisition cost
+- Lifetime value
+- Churn
+- Infrastructure expenses
+- Processing costs
+- Payment fees
+- Advertising RPM scenarios
+- Break-even point
+- Gross margin
+
+Model pessimistic, expected and optimistic scenarios with
+all assumptions clearly labelled.
+
+============================================================
+16. DATABASE AND MULTI-TENANCY
+============================================================
+
+Use PostgreSQL with an organisation-based multi-tenant model.
+
+Plan entities including:
+
+- profiles
+- organisations
+- organisation_members
+- customers
+- services
+- rate_cards
+- calculator_versions
+- saved_calculations
+- quotes
+- quote_items
+- quote_versions
+- quote_events
+- quote_share_links
+- leads
+- jobs
+- actual_job_costs
+- widgets
+- widget_submissions
+- subscriptions
+- entitlements
+- usage_records
+- webhook_events
+- notifications
+- audit_logs
+
+Design an ER diagram.
+
+Define:
+
+- Primary keys
+- Foreign keys
+- Unique constraints
+- Data types
+- Monetary precision
+- Indexes
+- Ownership
+- Tenant isolation
+- Row-level security
+- Transactions
+- Retention
+- Deletion behaviour
+
+Use version-controlled migrations.
+
+Never rely exclusively on frontend access checks.
+
+Write tests proving that users cannot access another
+organisation's records.
+
+Avoid exposing service-role credentials to the browser.
+
+Design backup, restoration and migration rollback procedures.
+
+============================================================
+17. SECURITY AND PRIVACY
+============================================================
+
+Use current OWASP ASVS guidance as an engineering baseline.
+
+Produce a threat model covering the actual architecture.
+
+Implement:
+
+- Secure authentication
+- Session management
+- Organisation-level access control
+- Server-side authorisation
+- Strict input validation
+- Row-level security
+- Rate limits
+- Resource quotas
+- Secure cookies
+- Appropriate browser security headers
+- CSRF protection where applicable
+- Safe rendering of user content
+- Restricted file uploads
+- Secrets management
+- Dependency monitoring
+- Secure payment webhooks
+- Audit logs
+- Error sanitisation
+- Sensitive information redaction
+- Private storage
+- Secure account deletion workflows
+
+Protect embedded widgets, public links, PDF generation,
+email delivery and export functionality against misuse.
+
+Do not log private customer information unnecessarily.
+
+Keep development, test, staging and production environments
+separate.
+
+Prepare privacy requirements for international users.
+
+Include:
+
+- Privacy policy requirements
+- Terms of service requirements
+- Cookie and tracking preferences
+- Data retention
+- Data export
+- Account deletion
+- Subprocessor documentation
+- Advertising disclosures
+
+Flag areas requiring professional legal or accounting review.
+
+Do not claim legal compliance without verification.
+
+============================================================
+18. PERFORMANCE AND SCALABILITY
+============================================================
+
+Set initial engineering targets:
+
+- LCP at or below 2.5 seconds
+- INP at or below 200 milliseconds
+- CLS at or below 0.1
+- Lighthouse Performance target 90+
+- Lighthouse Accessibility target 95+
+- Lighthouse SEO target 95+
+- Lighthouse Best Practices target 95+
+
+Measure real-user Core Web Vitals at the 75th percentile
+when sufficient data exists.
+
+Optimise:
+
+- Bundle size
+- Image loading
+- Font loading
+- Database queries
+- Network waterfalls
+- Server response time
+- Public page caching
+- Client-side calculation responsiveness
+
+Separate public cacheable content from private user data.
+
+Use cache keys and invalidation strategies that maintain
+tenant isolation.
+
+Design for horizontal scaling.
+
+Consider background jobs for:
+
+- PDF generation
+- Email delivery
+- Bulk processing
+- Scheduled reminders
+- Analytics aggregation
+
+Introduce Redis and dedicated workers only when justified.
+
+Prepare capacity and cost scenarios for:
+
+- 1,000 monthly active users
+- 10,000 monthly active users
+- 100,000 monthly active users
+- 1 million monthly active users
+
+Define assumptions for concurrent users, requests per
+second, database workload and storage.
+
+Distinguish estimated capacity from measured capacity.
+
+Do not claim the application supports a traffic level
+without appropriate evidence.
+
+============================================================
+19. ANALYTICS AND PRODUCT GROWTH
+============================================================
+
+Implement a privacy-conscious event tracking plan.
+
+Required events include:
+
+- calculator_viewed
+- calculator_started
+- calculator_completed
+- quote_started
+- quote_generated
+- quote_downloaded
+- signup_started
+- signup_completed
+- quote_sent
+- quote_accepted
+- widget_created
+- widget_installed
+- lead_received
+- checkout_started
+- subscription_started
+- subscription_cancelled
+
+Avoid transmitting personal customer details and sensitive
+calculation inputs through analytics.
+
+Track:
+
+- Organic traffic
+- Search impressions
+- Search click-through rate
+- Calculator completion rate
+- Quote generation rate
+- Signup conversion
+- Activation rate
+- Free-to-paid conversion
+- Retention
+- Churn
+- Recurring revenue
+- Customer acquisition cost
+- Revenue per visitor
+
+Define activation as a meaningful product outcome.
+
+Plan experiments for onboarding, pricing, conversion
+and calculator usability.
+
+============================================================
+20. TESTING AND QUALITY ASSURANCE
+============================================================
+
+Create a comprehensive testing strategy.
+
+UNIT TESTS
+
+- Calculation formulas
+- Monetary rounding
+- Currency formatting
+- Business rules
+- Validation
+- Entitlements
+- State transitions
+
+INTEGRATION TESTS
+
+- Authentication
+- Organisation membership
+- Database isolation
+- Quote creation
+- Quote approval
+- Billing webhooks
+- File access
+- Usage limits
+
+END-TO-END TESTS
+
+- Anonymous calculator usage
+- Quote generation
+- Signup
+- Login
+- Dashboard
+- Customer creation
+- Quote editing
+- Quote sharing
+- Quote approval
+- Subscription sandbox checkout
+- Embedded calculator usage
+
+VISUAL TESTS
+
+- Mobile
+- Tablet
+- Desktop
+- Large screens
+- Empty states
+- Loading states
+- Error states
+
+Use representative viewport widths including:
+
+360px
+390px
+768px
+1024px
+1440px
+
+Use Playwright to actually navigate and interact with
+the application.
+
+Capture screenshots for significant UI milestones.
+
+Review the resulting screenshots.
+
+Do not claim that a feature works based solely on a
+successful build.
+
+Create appropriate performance and accessibility checks.
+
+============================================================
+21. GITHUB REPOSITORY AND VERSION CONTROL
+============================================================
+
+The user explicitly authorises creating a GitHub repository
+and pushing the project code feature by feature.
+
+Use the authenticated GitHub account.
+
+Verify the active account and repository destination.
+
+If no project repository exists, create a PRIVATE repository
+using a sensible temporary name such as:
+
+quotecraft-worthwise
+
+Use GitHub CLI or a supported GitHub integration.
+
+Avoid creating a duplicate repository if one already exists.
+
+Never overwrite unrelated repositories or existing work.
+
+Never publish the repository publicly without authorisation.
+
+If authentication is unavailable, complete the local work,
+prepare the Git history and report the exact authentication
+blocker.
+
+Never request raw account passwords or access tokens in chat.
+
+Git strategy:
+
+main
+- Stable, verified integration branch.
+
+Feature branches:
+
+feat/project-foundation
+feat/design-system
+feat/calculation-engine
+feat/cleaning-calculators
+feat/quote-generator
+feat/authentication
+feat/customer-management
+feat/quote-management
+feat/embedded-widget
+feat/subscription-billing
+feat/business-analytics
+feat/seo-content
+
+Additional branch types:
+
+fix/
+refactor/
+docs/
+test/
+chore/
+
+Use Conventional Commits.
+
+Examples:
+
+feat(calculators): implement cleaning pricing engine
+
+feat(quotes): add branded PDF quotation generation
+
+feat(auth): implement organisation-based authentication
+
+fix(pricing): correct margin rounding edge cases
+
+docs(architecture): document multi-tenant data model
+
+Commit and push policy:
+
+- Work locally during a feature.
+- Make logical local commits when useful.
+- Do not push after every small edit.
+- Do not push incomplete changes merely to show activity.
+- Run relevant tests and checks.
+- Review the complete feature diff.
+- Update documentation and CHANGELOG.
+- Push the completed feature branch as one coherent milestone.
+- Create a descriptive pull request.
+- Include implementation summary, test evidence, screenshots
+  where relevant, migrations and known limitations.
+- Respect existing required reviews and branch protections.
+- Merge completed features into main when authorised by the
+  workflow and all required checks pass.
+- Preserve a clean, understandable Git history.
+- Never force-push shared branches.
+- Never commit secrets, credentials or private user data.
+
+Initial milestone:
+
+docs/foundation-and-product-plan
+
+Push the initial completed planning and setup milestone after
+reviewing its contents.
+
+If a blank repository requires an initial main branch commit,
+create a minimal clean foundation commit first.
+
+Maintain GitHub issues or a documented backlog for major
+features.
+
+============================================================
+22. CI/CD AND DEVOPS
+============================================================
+
+Configure GitHub Actions for:
+
+- Dependency installation
+- Lockfile consistency
+- Formatting
+- Linting
+- Type checking
+- Unit tests
+- Integration tests
+- Production build
+- Browser smoke tests
+- Dependency review where supported
+- Secret scanning where supported
+
+Use least-privilege workflow permissions.
+
+Pin external actions appropriately.
+
+Separate preview deployments and production releases.
+
+Prepare:
+
+- Environment configuration
+- Deployment instructions
+- Rollback procedure
+- Database migration process
+- Error monitoring
+- Health checks
+- Availability monitoring
+- Backup restoration process
+- Incident response documentation
+
+Do not connect production services or incur charges without
+explicit authorisation.
+
+============================================================
+23. DOCUMENTATION DELIVERABLES
+============================================================
+
+Create and maintain:
+
+README.md
+AGENTS.md
+CONTRIBUTING.md
+SECURITY.md
+CHANGELOG.md
+
+docs/product/PRD.md
+docs/product/COMPETITOR_RESEARCH.md
+docs/product/USER_PERSONAS.md
+docs/product/USER_JOURNEYS.md
+docs/product/FEATURE_MATRIX.md
+docs/product/VALIDATION_PLAN.md
+
+docs/architecture/SYSTEM_DESIGN.md
+docs/architecture/API_DESIGN.md
+docs/architecture/SCALABILITY.md
+docs/architecture/TECH_STACK.md
+
+docs/database/SCHEMA.md
+docs/database/ERD.md
+docs/database/RLS_POLICIES.md
+
+docs/design/DESIGN_SYSTEM.md
+docs/design/PAGE_INVENTORY.md
+docs/design/WIREFRAMES.md
+
+docs/security/THREAT_MODEL.md
+docs/security/SECURITY_CHECKLIST.md
+
+docs/marketing/SEO_STRATEGY.md
+docs/marketing/KEYWORD_RESEARCH.md
+docs/marketing/MONETISATION.md
+docs/marketing/GO_TO_MARKET.md
+docs/marketing/ANALYTICS.md
+
+docs/operations/DEPLOYMENT.md
+docs/operations/TESTING.md
+docs/operations/COST_MODEL.md
+docs/operations/MONITORING.md
+
+docs/agents/SKILLS.md
+docs/agents/SKILLS_MANIFEST.json
+docs/agents/COMPATIBILITY.md
+docs/agents/WORKFLOW.md
+docs/agents/HANDOFF.md
+
+docs/roadmap/MASTER_PLAN.md
+docs/roadmap/MILESTONES.md
+docs/roadmap/STATUS.md
+docs/roadmap/BACKLOG.md
+
+Use Mermaid diagrams where useful for architecture,
+database relationships and user flows.
+
+Keep documentation concise, actionable and consistent.
+
+Avoid duplicate documents and unnecessary filler.
+
+Create documentation progressively, with the planning
+documents populated during the initial phase and operational
+documents updated as implementation proceeds.
+
+============================================================
+24. IMPLEMENTATION ROADMAP
+============================================================
+
+Organise the project into feature-level milestones.
+
+MILESTONE 0
+Research, agent configuration, GitHub repository,
+architecture and product planning.
+
+MILESTONE 1
+Application foundation, development environment,
+design tokens, shared UI and CI.
+
+MILESTONE 2
+Reusable calculation engine with comprehensive tests.
+
+MILESTONE 3
+Initial cleaning calculators and public SEO pages.
+
+MILESTONE 4
+Professional quotation builder and PDF export.
+
+EARLY MVP CHECKPOINT
+
+At this point, users should be able to calculate prices
+and create useful quotations.
+
+Obtain feedback before expanding unnecessarily.
+
+MILESTONE 5
+Authentication, organisations and database isolation.
+
+MILESTONE 6
+Dashboard, customer records, saved calculations and quotes.
+
+MILESTONE 7
+Secure sharing, quote approvals and lifecycle management.
+
+MILESTONE 8
+Embeddable calculators and lead collection.
+
+MILESTONE 9
+Subscriptions, billing and entitlement enforcement.
+
+MILESTONE 10
+Business analytics and estimated versus actual profit.
+
+MILESTONE 11
+SEO expansion, educational content and growth experiments.
+
+MILESTONE 12
+Security review, performance testing, accessibility,
+reliability and production readiness.
+
+MILESTONE 13
+Controlled beta launch, user feedback and iteration.
+
+Security, testing and performance must be addressed
+throughout development.
+
+For every milestone define:
+
+- Objective
+- Dependencies
+- User stories
+- Tasks
+- Relevant skills
+- Agent responsibilities
+- Deliverables
+- Acceptance criteria
+- Testing requirements
+- Estimated effort
+- Risks
+- Git branch
+- Proposed pull request title
+- Completion status
+
+Identify the critical path.
+
+Differentiate MVP features from later enhancements.
+
+============================================================
+25. DEFINITION OF DONE
+============================================================
+
+A feature is complete only when:
+
+- Acceptance criteria are satisfied.
+- The implementation is functional.
+- Relevant tests pass.
+- Type checks pass.
+- Applicable lint checks pass.
+- Production build succeeds.
+- Relevant browser flows are verified.
+- Mobile behaviour is reviewed.
+- Security requirements are addressed.
+- Loading and error states are handled.
+- Documentation is updated.
+- The feature diff has been reviewed.
+- The completed milestone is pushed to GitHub.
+- Remaining limitations are honestly documented.
+
+If a required check cannot run, mark it as blocked or
+unverified and explain why.
+
+Never fabricate results, screenshots, installations,
+deployments, GitHub links or completed features.
+
+============================================================
+26. AUTONOMY AND OPERATING PRINCIPLES
+============================================================
+
+Proceed independently with authorised routine tasks.
+
+Make reasonable technical decisions and document them.
+
+Investigate errors and attempt appropriate fixes.
+
+Do not repeatedly ask the user to select minor dependencies,
+folder names, variable names or routine implementation details.
+
+Do not unnecessarily rewrite functioning code.
+
+Do not introduce paid infrastructure without justification
+and authorisation.
+
+Keep the development environment lightweight.
+
+Prioritise maintainability and readable code.
+
+Avoid unnecessary abstractions.
+
+Use meaningful naming and explain complex business logic.
+
+Ensure the founder can understand, maintain and explain
+the architecture during technical interviews.
+
+Request user input for materially consequential unresolved
+product decisions, expenditure, destructive operations,
+production deployment and external communications.
+
+============================================================
+27. FIRST RESPONSE AND INITIAL OUTPUT
+============================================================
+
+Begin the initial planning and setup phase now.
+
+Do not simply repeat these instructions.
+
+Inspect the actual environment and perform the authorised
+setup work.
+
+After completing the initial phase, provide:
+
+1. Executive product summary.
+2. Research findings and competitive differentiation.
+3. Recommended final architecture.
+4. Technology stack and justifications.
+5. Project folder structure.
+6. Database ER diagram.
+7. Application architecture diagram.
+8. Complete feature inventory.
+9. MVP scope.
+10. Complete implementation roadmap.
+11. Skill installation and compatibility report.
+12. Shared agent configuration report.
+13. GitHub repository URL and actual Git status.
+14. Estimated development effort.
+15. Estimated infrastructure costs.
+16. Monetisation strategy.
+17. SEO and customer acquisition strategy.
+18. Security and scalability considerations.
+19. Outstanding decisions and blockers.
+20. Recommended first implementation milestone.
+
+Provide a concise summary in chat and maintain the detailed
+plan in the repository documentation.
+
+Leave the project organised so another compatible coding
+agent can resume development without requiring the entire
+conversation history.
+
+STOP after completing the planning and setup phase and
+present the plan for product approval.
+
+Once the plan is approved, execute the roadmap feature by
+feature according to the GitHub workflow.
+
+Begin now.
