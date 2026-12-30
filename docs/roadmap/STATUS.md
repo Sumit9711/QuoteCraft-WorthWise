@@ -10,7 +10,7 @@ The founder approved the product plan and requested application development. Ini
 | --- | --- |
 | Workspace | Original `Begin.txt` and new planning files. No pre-existing repository or application code was found. |
 | Local Git | Git 2.47.0 initialized an unborn `main`. The Git metadata is read-only in the default sandbox; an approved elevated command successfully added `origin` for `https://github.com/Sumit9711/QuoteCraft-WorthWise.git`. |
-| GitHub | The supplied repository exists and is empty, with `main` as its default branch and push permission for the linked account. GitHub reports it as public. The project instructions specify a private repository, so publication is pending a visibility decision. |
+| GitHub | The supplied repository exists with `main` as its default branch and push permission for the linked account. GitHub reports it as public, and the founder explicitly approved publication to this public repository. |
 | Runtime | Node 22.12.0, npm 11.14.1, pnpm 10.34.5 and Git 2.47.0.windows.1 available. Chrome and Edge executables are present. Docker CLI is present, Linux engine unavailable. |
 | Skills | Registry validation passed. Project-local installation is blocked by the current Node/Skills CLI mismatch, npm offline cache and restricted `.agents` writes. See [skill status and compatibility](../agents/SKILLS.md). |
 | Package registry | npm and pnpm point to `https://registry.npmjs.org/`. npm's offline setting is `true`. The process has `HTTP_PROXY`, `HTTPS_PROXY` and `ALL_PROXY` set to `http://127.0.0.1:9`. `npm ping --offline=false --fetch-retries=0 --fetch-timeout=7000` failed with `ECONNREFUSED 127.0.0.1:9`. |
@@ -25,6 +25,5 @@ The founder approved the product plan and requested application development. Ini
 - Verify the US residential cleaning MVP with real cleaners after a runnable build.
 - Validate the margin workflow and annual/monthly pricing with cleaners. Decide which saved or team workflows deserve earlier investment.
 - Verify founder-specific merchant eligibility and tax/accounting obligations before a production billing selection.
-- Confirm whether the supplied public GitHub repository should be made private before publishing the milestone.
 
 See the [master plan](MASTER_PLAN.md) and [milestones](MILESTONES.md).

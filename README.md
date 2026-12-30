@@ -1,9 +1,41 @@
 # QuoteCraft + WorthWise
 
-QuoteCraft + WorthWise helps residential cleaning businesses calculate a profitable service price and turn it into a customer-ready quote. The first audience is independent cleaners and small residential cleaning teams in the United States. The working brand is temporary.
+**Price the job with confidence. Send a quote your customer can understand.**
 
-The product plan was approved. An initial anonymous calculator and quote implementation is in progress. Start with the [roadmap](docs/roadmap/MASTER_PLAN.md), [product brief](docs/product/PRD.md), [architecture](docs/architecture/SYSTEM_DESIGN.md) and [status](docs/roadmap/STATUS.md). The original [project brief](Begin.txt) is preserved.
+QuoteCraft + WorthWise is an early-stage pricing and quotation app for service businesses, starting with US residential cleaners. The first workflow works without an account: calculate a cleaning price, review the margin, and turn the result into a printable customer quote.
 
-When dependencies are available, run `pnpm install`, `pnpm dev`, `pnpm lint`, `pnpm test`, `pnpm typecheck`, `pnpm build` and `pnpm test:e2e`. Run the build before Playwright: the browser test starts the production server with `next start`. The pricing tool is at `/calculators/house-cleaning-pricing`; it transfers a customer-safe service description and price to `/quote-generator`. The quote page prints through the browser's Save as PDF workflow.
+## What works today
 
-Run `node scripts/verify-skills.mjs` to verify the local skill registry. See [agent instructions](AGENTS.md) and the [handoff](docs/agents/HANDOFF.md) for environment checks and continuation.
+- **Cleaning price calculator:** factor in labor, supplies, travel, equipment, overhead, margin, discounts, and optional tax.
+- **Quick calculators:** estimate labor cost or job profit separately.
+- **Customer quote:** carry the service description and customer price into an editable quote. Internal costs and margins stay out of the customer preview.
+- **Print or save as PDF:** use the browser's print dialog for a customer copy. Draft data stays in the browser session.
+
+This is an MVP in progress. Accounts, saved records, sharing, billing, and reporting are planned work.
+
+## Run locally
+
+Requires Node.js 20.9 or newer and pnpm 10.34.5.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+Open `http://localhost:3000/calculators/house-cleaning-pricing`. The quote builder is at `/quote-generator`.
+
+## Verify
+
+```bash
+pnpm typecheck
+pnpm lint
+pnpm test
+pnpm build
+pnpm test:e2e
+```
+
+Build before running Playwright. Its web server uses `next start` on `127.0.0.1:3000` so the browser test exercises the production build. The test covers the calculator-to-quote handoff, customer-safe preview, print invocation, print layout, and PDF output.
+
+## Project notes
+
+The [roadmap](docs/roadmap/MASTER_PLAN.md), [product brief](docs/product/PRD.md), [architecture](docs/architecture/SYSTEM_DESIGN.md), and [current status](docs/roadmap/STATUS.md) describe the approved scope and progress. The original [project brief](Begin.txt) is preserved. See [AGENTS.md](AGENTS.md) for contributor workflow and `node scripts/verify-skills.mjs` for the skill registry check.
